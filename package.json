@@ -96,7 +96,8 @@
     "pretest": "npm run gen:version",
     "test": "vitest run",
     "prepare": "npm run build",
-    "publish:public": "pnpm publish --access public"
+    "publish:public": "node scripts/publish.mjs",
+    "publish:check": "node scripts/publish.mjs --check"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
