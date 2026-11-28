@@ -41,5 +41,5 @@ if (checkOnly) process.exit(0)
 const scope = pkg.name.startsWith('@') ? pkg.name.slice(1).split('/')[0] : ''
 if (scope && user !== scope) console.warn(`注意：当前账号是 ${user}，scope 是 @${scope}，发布需要该 scope/组织的权限`)
 
-const publish = run('pnpm', ['publish', '--access', 'public'])
+const publish = run('pnpm', ['publish', '--access', 'public', ...process.argv.slice(2).filter((a) => a !== '--check')])
 process.exit(publish.status ?? 1)
