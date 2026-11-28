@@ -12,7 +12,7 @@ const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url),
 
 describe('package contract', () => {
   it('is an ESM package with no side effects', () => {
-    expect(pkg.name).toBe('retro-skills-utils')
+    expect(pkg.name).toBe('@seedhuang/retro-skills-utils')
     expect(pkg.type).toBe('module')
     expect(pkg.sideEffects).toBe(false)
   })

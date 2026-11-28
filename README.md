@@ -17,12 +17,12 @@ npm test
 ```json
 {
   "dependencies": {
-    "retro-skills-utils": "file:../retro-skills-utils"
+    "@seedhuang/retro-skills-utils": "file:../retro-skills-utils"
   }
 }
 ```
 
-发布 npm 后只把 `file:../retro-skills-utils` 改成版本号，业务 import 不变。
+发布 npm 后只把 `file:../retro-skills-utils` 改成版本号，业务 import `@seedhuang/retro-skills-utils/...` 不变。
 
 ## 子路径（按任务逐步加入）
 

@@ -1,5 +1,5 @@
 {
-  "name": "retro-skills-utils",
+  "name": "@seedhuang/retro-skills-utils",
   "version": "0.1.0",
   "description": "retro-skills 共享工具库：Markdown 组件、JSON/FS、CLI 契约与 diff",
   "type": "module",
@@ -81,7 +81,8 @@
     "dist"
   ],
   "publishConfig": {
-    "registry": "https://registry.npmjs.org"
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
   },
   "engines": {
     "node": ">=20"
