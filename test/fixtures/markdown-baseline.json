@@ -1,0 +1,21 @@
+{
+  "document": "# 标题\n正文\n- a\n- b\n1. x\n2. y\n> 注\n\nraw1\nraw2\n",
+  "tableSpaced": "| 项 | 证据 |\n| :--- | :---: |\n| A\\|B | c\\\\d |\n| \\`x\\` | 第一行<br>第二行 |\n",
+  "tableCompact": "| 项 | 证据 |\n|:---|:---:|\n| A\\|B | c\\\\d |\n| \\`x\\` | 第一行<br>第二行 |\n",
+  "tableLines": [
+    "| 项 | 证据 |",
+    "| :--- | :---: |",
+    "| A\\|B | c\\\\d |",
+    "| \\`x\\` | 第一行<br>第二行 |"
+  ],
+  "inline": {
+    "text": "a",
+    "bold": "**b**",
+    "italic": "*c*",
+    "inlineCode": "`d`",
+    "link": "[l](u)",
+    "code": "```js\nx\n```",
+    "hr": "---"
+  },
+  "md": "# T\nP\n| 项 | 证据 |\n|:---|:---:|\n| A\\|B | c\\\\d |\n| \\`x\\` | 第一行<br>第二行 |\n"
+}

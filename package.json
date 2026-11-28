@@ -1,0 +1,102 @@
+{
+  "name": "retro-skills-utils",
+  "version": "0.1.0",
+  "description": "retro-skills 共享工具库：Markdown 组件、JSON/FS、CLI 契约与 diff",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./markdown": {
+      "types": "./dist/markdown/index.d.ts",
+      "import": "./dist/markdown/index.js"
+    },
+    "./markdown/rows": {
+      "types": "./dist/markdown/rows.d.ts",
+      "import": "./dist/markdown/rows.js"
+    },
+    "./markdown/table": {
+      "types": "./dist/markdown/table.d.ts",
+      "import": "./dist/markdown/table.js"
+    },
+    "./markdown/blocks": {
+      "types": "./dist/markdown/blocks.d.ts",
+      "import": "./dist/markdown/blocks.js"
+    },
+    "./markdown/inline": {
+      "types": "./dist/markdown/inline.d.ts",
+      "import": "./dist/markdown/inline.js"
+    },
+    "./markdown/errors": {
+      "types": "./dist/markdown/errors.d.ts",
+      "import": "./dist/markdown/errors.js"
+    },
+    "./fs/json": {
+      "types": "./dist/fs/json.d.ts",
+      "import": "./dist/fs/json.js"
+    },
+    "./fs/atomic-write": {
+      "types": "./dist/fs/atomic-write.d.ts",
+      "import": "./dist/fs/atomic-write.js"
+    },
+    "./text/normalize": {
+      "types": "./dist/text/normalize.d.ts",
+      "import": "./dist/text/normalize.js"
+    },
+    "./diff": {
+      "types": "./dist/diff/index.d.ts",
+      "import": "./dist/diff/index.js"
+    },
+    "./timing": {
+      "types": "./dist/timing/index.d.ts",
+      "import": "./dist/timing/index.js"
+    },
+    "./cli/run": {
+      "types": "./dist/cli/run.d.ts",
+      "import": "./dist/cli/run.js"
+    },
+    "./cli/args": {
+      "types": "./dist/cli/args.d.ts",
+      "import": "./dist/cli/args.js"
+    },
+    "./cli/spec": {
+      "types": "./dist/cli/spec.d.ts",
+      "import": "./dist/cli/spec.js"
+    },
+    "./cli/help": {
+      "types": "./dist/cli/help.d.ts",
+      "import": "./dist/cli/help.js"
+    },
+    "./cli/envelope": {
+      "types": "./dist/cli/envelope.d.ts",
+      "import": "./dist/cli/envelope.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "gen:version": "node scripts/gen-version.mjs",
+    "prebuild": "npm run gen:version",
+    "build": "tsc -p tsconfig.build.json",
+    "pretypecheck": "npm run gen:version",
+    "typecheck": "tsc --noEmit",
+    "pretest": "npm run gen:version",
+    "test": "vitest run",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.0"
+  },
+  "license": "MIT"
+}
