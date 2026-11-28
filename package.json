@@ -80,6 +80,9 @@
   "files": [
     "dist"
   ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
+  },
   "engines": {
     "node": ">=20"
   },
@@ -91,7 +94,8 @@
     "typecheck": "tsc --noEmit",
     "pretest": "npm run gen:version",
     "test": "vitest run",
-    "prepare": "npm run build"
+    "prepare": "npm run build",
+    "publish:public": "pnpm publish --access public"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
