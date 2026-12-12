@@ -24,16 +24,23 @@ npm test
 
 发布 npm 后只把 `file:../retro-skills-utils` 改成版本号，业务 import `@seedhuang/retro-skills-utils/...` 不变。
 
-## 子路径（按任务逐步加入）
+## 子路径
 
-计划中的公开子路径：
+已导出的公开子路径：
 
-- `markdown/rows` / `markdown/table` / `markdown/blocks` / `markdown/inline` / `markdown/errors`
+- `markdown` / `markdown/rows` / `markdown/table` / `markdown/blocks` / `markdown/inline` / `markdown/errors`
 - `fs/json` / `fs/atomic-write` / `text/normalize`
 - `cli/args` / `cli/spec` / `cli/help` / `cli/envelope` / `cli/run`
 - `diff` / `timing`
 
-当前骨架只导出 `.`；每加入一个模块，同时在 `package.json` 的 `exports` 中登记。
+根入口只导出 `VERSION`（构建期由 `package.json.version` 注入）。新增模块时同时在 `package.json` 的 `exports` 中登记。
+
+## 发布
+
+```bash
+npm run publish:check    # 只检查 npmjs 登录态
+npm run publish:public   # 已登录直接发布，未登录先走 npm login
+```
 
 ## 约束
 

@@ -78,8 +78,25 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "dist"
+    "dist",
+    "src"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeedHuang/retro-skills-utils.git"
+  },
+  "homepage": "https://github.com/SeedHuang/retro-skills-utils#readme",
+  "bugs": {
+    "url": "https://github.com/SeedHuang/retro-skills-utils/issues"
+  },
+  "keywords": [
+    "markdown",
+    "cli",
+    "utils",
+    "typescript",
+    "retro-skills"
+  ],
+  "author": "SeedHuang",
   "publishConfig": {
     "registry": "https://registry.npmjs.org",
     "access": "public"
