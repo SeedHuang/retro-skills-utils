@@ -68,10 +68,12 @@ import { md } from '@seedhuang/retro-skills-utils/markdown'
 ```bash
 npm run publish:check    # 只检查 npmjs 登录态
 npm run publish:public   # 已登录直接发布，未登录先走 npm login
+npm run release          # = npm publish，发布前自动跑 prepublishOnly
 ```
 
+- `prepublishOnly` = `npm run verify`：typecheck + 本机测试 + Linux 容器测试，任一失败即中止发布；build 由 `prepare` 在打包前完成（发布机需要有 Docker）
 - 目标 registry 与访问级别由 `publishConfig` 固定：`https://registry.npmjs.org` + `public`
-- 账号开启 2FA 时需一次性验证码：`npm run publish:public -- --otp 123456`
+- 账号开启 2FA 时需一次性验证码：`npm run publish:public -- --otp 123456`（`npm publish` 会在交互终端提示输入）
 - 发布要求工作区干净（pnpm 会检查 git），且版本号未被占用；发新版本先 `npm version patch`
 
 ## 约束
