@@ -112,6 +112,8 @@
     "typecheck": "tsc --noEmit",
     "pretest": "npm run gen:version",
     "test": "vitest run",
+    "test:linux": "node scripts/test-linux.mjs",
+    "verify": "npm run typecheck && npm test && npm run test:linux",
     "prepare": "npm run build",
     "publish:public": "node scripts/publish.mjs",
     "publish:check": "node scripts/publish.mjs --check"
